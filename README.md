@@ -9,6 +9,8 @@
 
 > **繁體中文速覽**：無需中轉、不經第三方伺服器、實測對 **5 小時與 7 天 Codex 額度均消耗 0%**。提供完整相容官方 Codex Desktop（含 `0.177+` Persistent 模式、`xhigh -> ultra` 自動升檔、斷線自動重連與 Local Computer 自動重掛）、仿原生 1:1 設計的本地網頁工作台（支援 1×–7× 平行子代理、即時思考鏈、內建 Chromium CDP 分割瀏覽器、檔案預覽、`/` 斜線技能與 7 步除錯重構工作流）、純零依賴 CLI 與 Windows 開機靜默自啟守護進程。
 
+![Codex Unlimit Web Workbench](assets/workbench.png)
+
 Zero `npm install` runtime dependencies — **100% Node.js (`>= 22.0.0`) standard library**.
 
 ---
