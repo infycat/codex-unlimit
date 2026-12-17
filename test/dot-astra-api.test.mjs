@@ -8441,6 +8441,7 @@ test("53. Open-source release readiness: log rotation, compact relay prompts & z
       "README.md",
       "LICENSE",
       ".gitignore",
+      ".gitattributes",
       "cli.mjs",
       "server.mjs",
       "dot-astra.cmd",
@@ -8478,6 +8479,11 @@ test("53. Open-source release readiness: log rotation, compact relay prompts & z
     ]) {
       assert.ok(gitignoreRaw.includes(mustIgnore), `.gitignore missing critical rule: ${mustIgnore}`);
     }
+
+    const ciRaw = fs.readFileSync(path.join(rootDir, ".github/workflows/ci.yml"), "utf8");
+    assert.ok(ciRaw.includes('node --check "$f"'), "CI must syntax-check every .mjs file individually");
+    const attrRaw = fs.readFileSync(path.join(rootDir, ".gitattributes"), "utf8");
+    assert.ok(attrRaw.includes("*.sh text eol=lf") && attrRaw.includes("*.cmd text eol=crlf"));
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }

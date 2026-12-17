@@ -18,8 +18,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-      - name: Syntax check
+      - name: Syntax check all modules
         shell: bash
-        run: node --check cli.mjs server.mjs lib/*.mjs test/*.mjs
+        run: |
+          for f in cli.mjs server.mjs lib/*.mjs test/*.mjs; do
+            node --check "$f"
+          done
       - name: Run full test suite
         run: npm test
+      - name: Verify package tarball contents
+        run: npm pack --dry-run
