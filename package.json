@@ -1,0 +1,57 @@
+{
+  "name": "dot-astra-api",
+  "version": "2.0.0",
+  "description": "Codex Unlimit — Zero-tunnel, zero-5h-quota local OpenAI API (127.0.0.1:8787), Codex Desktop 0.177+ Workspace Bridge, and Web Workbench for OpenAI Dot (GPT-6.3 Astra / Ultra / Persistent & 2x-7x Parallel Subagents).",
+  "type": "module",
+  "main": "./server.mjs",
+  "bin": {
+    "dot-astra": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "gpt-6.3-astra",
+    "dot",
+    "local-api",
+    "subagent",
+    "workbench",
+    "zero-dependency"
+  ],
+  "files": [
+    "cli.mjs",
+    "server.mjs",
+    "lib/",
+    "dot-astra.cmd",
+    "start-server.cmd",
+    "stop-server.cmd",
+    "Codex-Unlimit-助手.cmd",
+    "codex-unlimit-helper.cmd",
+    "dot-astra.sh",
+    "start-server.sh",
+    "stop-server.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./server.mjs",
+    "daemon:start": "node ./cli.mjs daemon-start",
+    "daemon:stop": "node ./cli.mjs daemon-stop",
+    "startup:on": "node ./cli.mjs startup on",
+    "startup:off": "node ./cli.mjs startup off",
+    "startup:status": "node ./cli.mjs startup status",
+    "helper": "node ./cli.mjs helper",
+    "doctor": "node ./cli.mjs doctor",
+    "cli": "node ./cli.mjs",
+    "codex:status": "node ./cli.mjs codex-status",
+    "codex:connect": "node ./cli.mjs codex-connect",
+    "codex:restore": "node ./cli.mjs codex-restore",
+    "quota": "node ./cli.mjs quota",
+    "models": "node ./cli.mjs models",
+    "health": "node ./cli.mjs health",
+    "test": "node --test ./test/dot-astra-api.test.mjs"
+  },
+  "license": "MIT"
+}
