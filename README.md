@@ -1,4 +1,7 @@
-# Codex Unlimit (`dot-astra-api`) `v2.0.0`
+<h1><img src="assets/codex.png" width="48" height="48" align="absmiddle" alt=""> codex-unlimit</h1>
+
+> [!WARNING]
+> **免責聲明（請先閱讀）**：本項目為非官方社群工具，與 OpenAI 無關，未獲 OpenAI 背書。使用本工具可能違反 OpenAI / ChatGPT / Codex 的服務條款，並可能導致帳號限制、額度調整或封禁；上游介面隨時可能變更或停止，0% 額度消耗為特定時間與帳號的實測結果，不保證持續有效。本工具會讀取本機 `~/.codex/auth.json` 的存取憑證並在本機啟動 API 伺服器，請勿將其暴露到互聯網、勿分享憑證，風險自負。作者不對任何帳號、資料或金錢損失負責。
 
 **Zero-Tunnel, 0%-Codex-Quota Local OpenAI API Gateway (`http://127.0.0.1:8787`), Native Codex Desktop Bridge (`0.174+` / `0.177+`), and Codex Web Workbench for OpenAI Dot (`GPT-6.3 Astra` / `Ultra` / `Persistent` & `2x–7x` Parallel Subagents).**
 
