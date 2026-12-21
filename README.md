@@ -15,7 +15,7 @@
 > | --- | --- | --- | --- |
 > | Free 免費版 | US$0 | 否 | 尚未開放 |
 > | ChatGPT Go | US$8 | 否 | 僅提升訊息、上傳與圖像額度，不含 Dot |
-> | ChatGPT Plus | US$20 | 是 | 個人版最低門檻，方案已包含（分批開放，需年滿 18 歲） |
+> | ChatGPT Plus | US$20 | 是 | 個人版最低門檻，方案已包含（分批開放） |
 > | ChatGPT Pro | US$100 起 | 是 | 已包含於方案內，並享有更高額度與旗艦模型 |
 
 **Zero-Tunnel, 0%-Codex-Quota Local OpenAI API Gateway (`http://127.0.0.1:8787`), Native Codex Desktop Bridge (`0.174+` / `0.177+`), and Codex Web Workbench for OpenAI Dot (`GPT-6.3 Astra` / `Ultra` / `Persistent` & `2x–7x` Parallel Subagents).**
