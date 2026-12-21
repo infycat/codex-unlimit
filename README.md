@@ -5,6 +5,11 @@
 > [!WARNING]
 > **免責聲明（請先閱讀）**：本項目為非官方社群工具，與 OpenAI 無關，未獲 OpenAI 背書。使用本工具可能違反 OpenAI / ChatGPT / Codex 的服務條款，並可能導致帳號限制、額度調整或封禁；上游介面隨時可能變更或停止，0% 額度消耗為特定時間與帳號的實測結果，不保證持續有效。本工具會讀取本機 `~/.codex/auth.json` 的存取憑證並在本機啟動 API 伺服器，請勿將其暴露到互聯網、勿分享憑證，風險自負。作者不對任何帳號、資料或金錢損失負責。
 
+> [!IMPORTANT]
+> **Dot 權益要求（使用前必讀）**：ChatGPT 的 **Dot 功能僅開放予 Plus 或以上權益用戶**（如 Plus、Pro）。免費版及 Go 等低於 Plus 的權益**無法使用 Dot**，因此亦無法使用本工具的 Dot 相關功能。使用前請先確認你的 ChatGPT 帳號已具備 **Plus 或以上**權益，並已啟用 Dot。
+>
+> **Dot entitlement**: ChatGPT's **Dot feature is only available to Plus-tier or higher subscribers** (e.g. Plus, Pro). Free and Go (below Plus) accounts **cannot use Dot**, and therefore cannot use this tool's Dot features. Make sure your ChatGPT account is on **Plus or above** with Dot enabled before using this tool.
+
 **Zero-Tunnel, 0%-Codex-Quota Local OpenAI API Gateway (`http://127.0.0.1:8787`), Native Codex Desktop Bridge (`0.174+` / `0.177+`), and Codex Web Workbench for OpenAI Dot (`GPT-6.3 Astra` / `Ultra` / `Persistent` & `2x–7x` Parallel Subagents).**
 
 > **繁體中文速覽**：無需中轉、不經第三方伺服器、實測對 **5 小時與 7 天 Codex 額度均消耗 0%**。提供完整相容官方 Codex Desktop（含 `0.177+` Persistent 模式、`xhigh -> ultra` 自動升檔、斷線自動重連與 Local Computer 自動重掛）、仿原生 1:1 設計的本地網頁工作台（支援 1×–7× 平行子代理、即時思考鏈、內建 Chromium CDP 分割瀏覽器、檔案預覽、`/` 斜線技能與 7 步除錯重構工作流）、純零依賴 CLI 與 Windows 開機靜默自啟守護進程。
@@ -30,7 +35,7 @@ Live measurements verified against `DiscoveryService/ReadAccountRateLimits` (`pr
 ## Prerequisites
 
 1. **Node.js `22.0.0+`** (recommended `22.15+` or `24+`).
-2. Signed-in **Official OpenAI Codex CLI / Codex Desktop** (so `~/.codex/auth.json` exists and is authenticated on ChatGPT Plus / Pro / Go) with **Dot** enabled on the account.
+2. Signed-in **Official OpenAI Codex CLI / Codex Desktop** (so `~/.codex/auth.json` exists and is authenticated on **ChatGPT Plus or above** — Dot is only available to Plus-tier or higher subscribers; Free / Go accounts cannot use Dot) with **Dot** enabled on the account.
 3. *(Optional for Native Workspace Bridge)*: Attach your local computer inside ChatGPT/Dot once — `dot-astra-api` automatically detects your computer, re-attaches it on room resets (`HTTP 404: Room not found`), and runs native shell/file workflows locally at `0%` quota.
 
 ---
