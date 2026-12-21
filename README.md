@@ -1,4 +1,5 @@
 <h1><img src="assets/codex.png" width="48" height="48" align="absmiddle" alt=""> codex-unlimit</h1>
+
 [![CI](https://github.com/infycat/codex-unlimit/actions/workflows/ci.yml/badge.svg)](https://github.com/infycat/codex-unlimit/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE) [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22-brightgreen.svg)](https://nodejs.org/) [![Release](https://img.shields.io/github/v/release/infycat/codex-unlimit)](https://github.com/infycat/codex-unlimit/releases)
 
 
